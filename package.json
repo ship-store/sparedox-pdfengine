@@ -5,7 +5,7 @@
   "keywords": [],
   "main": "src/index.js",
   "dependencies": {
-    "immutable": "3.8.2",
+    "immutable": "3.8.3",
     "react": "16.5.2",
     "react-bootstrap": "0.32.4",
     "react-data-grid": "5.0.1",
